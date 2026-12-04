@@ -88,6 +88,13 @@ img { display: block; max-width: 100%; }
   color: var(--hero-sub); line-height: 1.4; font-size: 20px;
 }
 .hero-sub .dot { font-size: 16px; }
+.hero-work {
+  display: inline-flex; align-items: center; gap: 9px; min-height: 44px;
+  margin-top: 19px; padding: 8px 17px; border: 1px solid #e5e7eb;
+  border-radius: 999px; background: #fff; color: #15171a; font-weight: 600;
+}
+.hero-work:hover { background: #e8e9ec; }
+
 
 .ticker { position: absolute; z-index: 3; left: 0; right: 0; top: 787px; height: 47px; overflow: hidden; }
 .ticker { background: #f4f3f2; border-block: 1px solid #e6e4e2; display: flex; align-items: center; }
